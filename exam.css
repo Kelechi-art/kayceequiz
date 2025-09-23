@@ -65,61 +65,9 @@ main button:hover{
 .result {
     display: none;
 }
-@media (min-width: 480px) {
-  .quiz-container {
-    max-width: 90%;
-    border-color: #00ff00; /* Green border to confirm this breakpoint */
-  }
 
-  .quiz-container h1 {
-    font-size: 1.8em;
-  }
-
-  .quiz-container h2 {
-    font-size: 1.4em;
-  }
-
-  .quiz-container button {
-    padding: 12px 25px;
-  }
-}
-
-/* Media query for tablets (min-width: 768px) */
-@media (min-width: 768px) {
-  .quiz-container {
-    max-width: 70%;
-    border-color: #0000ff; /* Blue border to confirm this breakpoint */
-  }
-
-  .quiz-container h1 {
-    font-size: 2.2em;
-  }
-
-  .quiz-container h2 {
-    font-size: 1.6em;
-  }
-
-  .quiz-container button {
-    padding: 14px 30px;
-  }
-}
-
-/* Media query for desktops (min-width: 1024px) */
-@media (min-width: 1024px) {
-  .quiz-container {
-    max-width: 50%;
-    border-color: #ff00ff; /* Purple border to confirm this breakpoint */
-  }
-
-  .quiz-container h1 {
-    font-size: 2.5em;
-  }
-
-  .quiz-container h2 {
-    font-size: 1.8em;
-  }
-
-  .quiz-container button {
-    padding: 16px 35px;
-  }
+@media (max-width: 480px) {
+    main{
+        width: 100%;
+    }
 }
