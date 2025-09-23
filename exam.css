@@ -65,3 +65,39 @@ main button:hover{
 .result {
     display: none;
 }
+@media (min-width: 768px) {
+  .quiz-container {
+    max-width: 80%;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  h2 {
+    font-size: 1.5em;
+  }
+
+  button {
+    padding: 12px 25px;
+  }
+}
+
+/* Media query for desktops (min-width: 1024px) */
+@media (min-width: 1024px) {
+  .quiz-container {
+    max-width: 60%;
+  }
+
+  h1 {
+    font-size: 2.5em;
+  }
+
+  h2 {
+    font-size: 1.8em;
+  }
+
+  button {
+    padding: 15px 30px;
+  }
+}
